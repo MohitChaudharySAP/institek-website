@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Institek — Run Your Institute Like a Pro</title>
+  <meta name="description" content="All-in-one ERP for coaching institutes. Attendance, fees, tests, and parent communication — automated." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <a href="#" class="nav-logo">
+        <span class="logo-mark">I</span>nstitek
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary nav-cta">Book Free Demo</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-primary">Book Free Demo</a>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <!-- Decorative background elements -->
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+
+    <div class="container hero-content">
+      <div class="hero-badge fade-in">
+        <span class="badge-dot"></span>
+        Trusted by 100+ coaching institutes across India 🚀
+      </div>
+
+      <h1 class="hero-headline fade-in delay-1">
+        Run Your Coaching<br />
+        Institute <span class="text-gradient">Like a Pro</span><br />
+        — Without the Chaos
+      </h1>
+
+      <p class="hero-sub fade-in delay-2">
+        Manage attendance, fees, tests &amp; parent communication — all in one powerful platform built for growing institutes.
+      </p>
+
+      <div class="hero-ctas fade-in delay-3">
+        <a href="#contact" class="btn btn-primary btn-lg">
+          Book Free Demo
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#how-it-works" class="btn btn-ghost btn-lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10,8 16,12 10,16 10,8"/></svg>
+          See How It Works
+        </a>
+      </div>
+
+      <!-- Dashboard mockup preview -->
+      <div class="hero-mockup fade-in delay-4">
+        <div class="mockup-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="mockup-url">app.institek.in/dashboard</span>
+        </div>
+        <div class="mockup-body">
+          <div class="mock-sidebar">
+            <div class="mock-logo-sm"></div>
+            <div class="mock-nav-item active"></div>
+            <div class="mock-nav-item"></div>
+            <div class="mock-nav-item"></div>
+            <div class="mock-nav-item"></div>
+            <div class="mock-nav-item"></div>
+          </div>
+          <div class="mock-main">
+            <div class="mock-header-row">
+              <div class="mock-title-block">
+                <div class="mock-line w60 bold"></div>
+                <div class="mock-line w40 thin"></div>
+              </div>
+              <div class="mock-chip active-chip">Live</div>
+            </div>
+            <div class="mock-stats-row">
+              <div class="mock-stat-card">
+                <div class="mock-stat-num accent">248</div>
+                <div class="mock-line w70 thin"></div>
+                <div class="mock-sparkline">
+                  <svg viewBox="0 0 80 30" fill="none"><polyline points="0,25 15,18 30,22 45,10 60,15 75,5" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+              </div>
+              <div class="mock-stat-card">
+                <div class="mock-stat-num green">₹1.2L</div>
+                <div class="mock-line w70 thin"></div>
+                <div class="mock-sparkline">
+                  <svg viewBox="0 0 80 30" fill="none"><polyline points="0,20 15,22 30,15 45,17 60,8 75,10" stroke="#4ade80" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+              </div>
+              <div class="mock-stat-card">
+                <div class="mock-stat-num purple">94%</div>
+                <div class="mock-line w70 thin"></div>
+                <div class="mock-sparkline">
+                  <svg viewBox="0 0 80 30" fill="none"><polyline points="0,15 15,12 30,18 45,8 60,12 75,6" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+              </div>
+            </div>
+            <div class="mock-table-area">
+              <div class="mock-table-header">
+                <div class="mock-line w30 thin"></div>
+                <div class="mock-line w20 thin"></div>
+                <div class="mock-line w20 thin"></div>
+                <div class="mock-chip status-chip">Present</div>
+              </div>
+              <div class="mock-table-row">
+                <div class="mock-avatar"></div>
+                <div class="mock-line w50 thin"></div>
+                <div class="mock-line w20 thin"></div>
+                <div class="mock-chip ok-chip">✓</div>
+              </div>
+              <div class="mock-table-row">
+                <div class="mock-avatar"></div>
+                <div class="mock-line w40 thin"></div>
+                <div class="mock-line w20 thin"></div>
+                <div class="mock-chip ok-chip">✓</div>
+              </div>
+              <div class="mock-table-row">
+                <div class="mock-avatar av2"></div>
+                <div class="mock-line w55 thin"></div>
+                <div class="mock-line w20 thin"></div>
+                <div class="mock-chip warn-chip">!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trust logos row -->
+    <div class="trust-strip container fade-in delay-4">
+      <p class="trust-label">Institutes across India trust Institek</p>
+      <div class="trust-logos">
+        <span>🏫 Brilliant Academy</span>
+        <span>📚 Excel Coaching</span>
+        <span>⭐ Pioneer Classes</span>
+        <span>🎯 Target Institute</span>
+        <span>🔬 Science Hub</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROBLEM ===================== -->
+  <section class="problem-section" id="problem">
+    <div class="container">
+      <div class="section-tag fade-up">The Problem</div>
+      <h2 class="section-title fade-up">Still Managing Your Institute<br />on <span class="text-gradient">Excel &amp; WhatsApp?</span></h2>
+      <p class="section-sub fade-up">You're leaving money, time, and growth on the table every single day.</p>
+
+      <div class="problem-grid">
+        <div class="problem-card fade-up">
+          <div class="problem-icon">📋</div>
+          <h3>Attendance Chaos</h3>
+          <p>Proxy entries, missed records, no real-time visibility — parents keep calling, you keep guessing.</p>
+        </div>
+        <div class="problem-card fade-up">
+          <div class="problem-icon">💸</div>
+          <h3>Fee Leakage</h3>
+          <p>Tracking dues on notebooks or Excel means unpaid fees slip through the cracks every month.</p>
+        </div>
+        <div class="problem-card fade-up">
+          <div class="problem-icon">📊</div>
+          <h3>No Performance Data</h3>
+          <p>No test records, no progress tracking — you can't identify struggling students until it's too late.</p>
+        </div>
+        <div class="problem-card fade-up">
+          <div class="problem-icon">⏰</div>
+          <h3>Hours Lost Daily</h3>
+          <p>10+ hours a week on manual admin work that should take minutes with the right system.</p>
+        </div>
+      </div>
+
+      <div class="problem-cta fade-up">
+        <div class="cost-callout">
+          <span class="cost-icon">⚠️</span>
+          <strong>This is costing you ₹50,000+ in lost revenue and 40+ hours every month.</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURES ===================== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-tag fade-up">Features</div>
+      <h2 class="section-title fade-up">Everything You Need,<br /><span class="text-gradient">All in One Place</span></h2>
+      <p class="section-sub fade-up">Institek replaces your spreadsheets, WhatsApp groups, and manual registers with one seamless platform.</p>
+
+      <div class="features-grid">
+        <div class="feature-card card-large fade-up">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap icon-blue">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Smart Attendance</h3>
+            <p>One-tap daily attendance with real-time parent notifications. See who's absent before they even get home.</p>
+            <ul class="feature-list">
+              <li>✓ Real-time parent SMS/app alerts</li>
+              <li>✓ Monthly attendance reports</li>
+              <li>✓ Batch-wise tracking</li>
+            </ul>
+          </div>
+          <div class="feature-visual att-visual">
+            <div class="att-card">
+              <div class="att-header">Today's Attendance</div>
+              <div class="att-ring-wrap">
+                <svg class="att-ring" viewBox="0 0 80 80">
+                  <circle cx="40" cy="40" r="32" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="8"/>
+                  <circle cx="40" cy="40" r="32" fill="none" stroke="var(--accent)" stroke-width="8" stroke-dasharray="176" stroke-dashoffset="26" stroke-linecap="round" transform="rotate(-90 40 40)"/>
+                </svg>
+                <div class="att-pct">85%</div>
+              </div>
+              <div class="att-legend">
+                <span class="leg-dot present"></span> 42 Present
+                <span class="leg-dot absent"></span> 8 Absent
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-card fade-up">
+          <div class="feature-icon-wrap icon-green">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Fee Management</h3>
+          <p>Auto-reminders, payment tracking, and instant receipts. Stop chasing fees manually.</p>
+          <ul class="feature-list">
+            <li>✓ Automated due reminders</li>
+            <li>✓ Digital receipts</li>
+            <li>✓ Revenue dashboard</li>
+          </ul>
+        </div>
+
+        <div class="feature-card fade-up">
+          <div class="feature-icon-wrap icon-purple">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <h3>Test Engine</h3>
+          <p>Create MCQ or subjective tests, auto-grade them, and generate performance reports instantly.</p>
+          <ul class="feature-list">
+            <li>✓ MCQ + subjective formats</li>
+            <li>✓ Auto-grading &amp; ranking</li>
+            <li>✓ Detailed score reports</li>
+          </ul>
+        </div>
+
+        <div class="feature-card fade-up">
+          <div class="feature-icon-wrap icon-orange">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>Parent App</h3>
+          <p>Keep parents informed with attendance, test results, and fee status — no WhatsApp chaos.</p>
+          <ul class="feature-list">
+            <li>✓ Push notifications</li>
+            <li>✓ Progress reports</li>
+            <li>✓ Direct messaging</li>
+          </ul>
+        </div>
+
+        <div class="feature-card fade-up">
+          <div class="feature-icon-wrap icon-cyan">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3>Analytics Dashboard</h3>
+          <p>Make data-driven decisions with real-time insights on revenue, performance, and institute health.</p>
+          <ul class="feature-list">
+            <li>✓ Revenue analytics</li>
+            <li>✓ Student performance trends</li>
+            <li>✓ Custom reports</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="how-section" id="how-it-works">
+    <div class="container">
+      <div class="section-tag fade-up">Process</div>
+      <h2 class="section-title fade-up">Up and Running in<br /><span class="text-gradient">Under 24 Hours</span></h2>
+
+      <div class="steps-container">
+        <div class="step-connector"></div>
+        <div class="step fade-up">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <div class="step-icon">🏫</div>
+            <h3>Setup Your Institute</h3>
+            <p>Add your institute details, batches, and subjects. Our onboarding team helps you get configured in under an hour.</p>
+          </div>
+        </div>
+        <div class="step fade-up">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <div class="step-icon">👨‍🎓</div>
+            <h3>Add Students &amp; Staff</h3>
+            <p>Import your student list in bulk or add them one by one. Assign them to batches, set fees, and you're live.</p>
+          </div>
+        </div>
+        <div class="step fade-up">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <div class="step-icon">🚀</div>
+            <h3>Automate &amp; Grow</h3>
+            <p>Watch Institek handle the admin. You focus on teaching — we handle the rest so you can grow faster.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BENEFITS ===================== -->
+  <section class="benefits-section" id="benefits">
+    <div class="container benefits-inner">
+      <div class="benefits-left fade-up">
+        <div class="section-tag">Why Institek</div>
+        <h2 class="section-title">The Unfair Advantage<br /><span class="text-gradient">for Growing Institutes</span></h2>
+        <p class="section-sub">While your competitors are stuck in spreadsheet hell, your institute runs like a well-oiled machine.</p>
+        <a href="#contact" class="btn btn-primary btn-lg">Get Started Today</a>
+      </div>
+      <div class="benefits-right">
+        <div class="benefit-item fade-up">
+          <div class="benefit-icon">⚡</div>
+          <div>
+            <h4>Save 10+ Hours Every Week</h4>
+            <p>Automate attendance, fee reminders, and reports. Get back your time.</p>
+          </div>
+        </div>
+        <div class="benefit-item fade-up">
+          <div class="benefit-icon">📈</div>
+          <div>
+            <h4>Increase Fee Collection by 30%</h4>
+            <p>Automated reminders mean no more missed payments or awkward follow-ups.</p>
+          </div>
+        </div>
+        <div class="benefit-item fade-up">
+          <div class="benefit-icon">👨‍👩‍👧</div>
+          <div>
+            <h4>Parents Love Transparency</h4>
+            <p>Real-time updates build trust. Happy parents = more referrals = faster growth.</p>
+          </div>
+        </div>
+        <div class="benefit-item fade-up">
+          <div class="benefit-icon">📊</div>
+          <div>
+            <h4>Make Smarter Decisions</h4>
+            <p>Know which batches perform, which students need help, and where revenue is growing.</p>
+          </div>
+        </div>
+        <div class="benefit-item fade-up">
+          <div class="benefit-icon">🔐</div>
+          <div>
+            <h4>100% Secure &amp; Reliable</h4>
+            <p>Your data is encrypted and backed up daily. 99.9% uptime guaranteed.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-tag fade-up">Testimonials</div>
+      <h2 class="section-title fade-up">Loved by Institute <span class="text-gradient">Owners</span></h2>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-up">
+          <div class="stars">★★★★★</div>
+          <p class="t-quote">"Institek reduced our manual work by 70%. Fee tracking used to take 2 days — now it's instant. Best decision we made this year."</p>
+          <div class="t-author">
+            <div class="t-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">RK</div>
+            <div>
+              <strong>Rajesh Kumar</strong>
+              <span>Director, Apex Coaching Centre, Delhi</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-up featured-t">
+          <div class="t-featured-label">⭐ Most Impactful</div>
+          <div class="stars">★★★★★</div>
+          <p class="t-quote">"Parents love the transparency. Attendance notifications go out automatically and we stopped getting 50 calls a day asking 'Is my child present?' Our reputation improved overnight."</p>
+          <div class="t-author">
+            <div class="t-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">PM</div>
+            <div>
+              <strong>Priya Mehta</strong>
+              <span>Owner, Future Leaders Academy, Mumbai</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-up">
+          <div class="stars">★★★★★</div>
+          <p class="t-quote">"The test engine is incredible. I set up a full mock test in 10 minutes, auto-graded 120 students, and had the leaderboard ready before the next class. Insane time saver."</p>
+          <div class="t-author">
+            <div class="t-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">AS</div>
+            <div>
+              <strong>Amit Sharma</strong>
+              <span>Founder, Zenith IIT Classes, Jaipur</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trust-numbers fade-up">
+        <div class="trust-stat">
+          <span class="stat-num">100+</span>
+          <span class="stat-label">Institutes</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-stat">
+          <span class="stat-num">15,000+</span>
+          <span class="stat-label">Students Managed</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-stat">
+          <span class="stat-num">₹2Cr+</span>
+          <span class="stat-label">Fees Processed</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-stat">
+          <span class="stat-num">4.9/5</span>
+          <span class="stat-label">Avg. Rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRICING ===================== -->
+  <section class="pricing-section" id="pricing">
+    <div class="container">
+      <div class="section-tag fade-up">Pricing</div>
+      <h2 class="section-title fade-up">Simple, Honest Pricing<br /><span class="text-gradient">No Surprises</span></h2>
+      <p class="section-sub fade-up">Pay only for what you use. Scale as your institute grows.</p>
+
+      <div class="pricing-grid">
+        <div class="pricing-card fade-up">
+          <div class="pricing-tier">Starter</div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-num">79</span>
+            <span class="price-period">/student/month</span>
+          </div>
+          <p class="price-sub">For institutes up to 100 students</p>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Attendance tracking</li>
+            <li><span class="check">✓</span> Fee management</li>
+            <li><span class="check">✓</span> Basic test engine</li>
+            <li><span class="check">✓</span> Parent notifications</li>
+            <li><span class="check">✓</span> Email support</li>
+            <li class="muted"><span>—</span> Advanced analytics</li>
+            <li class="muted"><span>—</span> Custom branding</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost pricing-btn">Start Free Demo</a>
+        </div>
+
+        <div class="pricing-card featured-plan fade-up">
+          <div class="popular-badge">Most Popular</div>
+          <div class="pricing-tier">Growth</div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-num">99</span>
+            <span class="price-period">/student/month</span>
+          </div>
+          <p class="price-sub">For institutes up to 300 students</p>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Everything in Starter</li>
+            <li><span class="check">✓</span> Advanced test engine + MCQ</li>
+            <li><span class="check">✓</span> Performance analytics</li>
+            <li><span class="check">✓</span> Parent mobile app</li>
+            <li><span class="check">✓</span> Priority support</li>
+            <li><span class="check">✓</span> Custom branding</li>
+            <li><span class="check">✓</span> Revenue reports</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary pricing-btn">Book Free Demo</a>
+        </div>
+
+        <div class="pricing-card fade-up">
+          <div class="pricing-tier">Scale</div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-num">79</span>
+            <span class="price-period">/student/month</span>
+          </div>
+          <p class="price-sub">500+ students, volume discounts</p>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Everything in Growth</li>
+            <li><span class="check">✓</span> Dedicated account manager</li>
+            <li><span class="check">✓</span> Multi-branch support</li>
+            <li><span class="check">✓</span> API access</li>
+            <li><span class="check">✓</span> Custom integrations</li>
+            <li><span class="check">✓</span> SLA guarantee</li>
+            <li><span class="check">✓</span> White-label option</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost pricing-btn">Talk to Sales</a>
+        </div>
+      </div>
+
+      <p class="pricing-note fade-up">✓ Free 30-day trial &nbsp;·&nbsp; ✓ No credit card needed &nbsp;·&nbsp; ✓ Cancel anytime &nbsp;·&nbsp; ✓ Free onboarding support</p>
+    </div>
+  </section>
+
+  <!-- ===================== CTA BANNER ===================== -->
+  <section class="cta-banner">
+    <div class="cta-orb-1"></div>
+    <div class="cta-orb-2"></div>
+    <div class="container cta-inner fade-up">
+      <h2>Ready to Simplify Your Institute?</h2>
+      <p>Join 100+ institutes already running smarter on Institek. Get a free demo — no commitment, no credit card.</p>
+      <div class="cta-buttons">
+        <a href="#contact" class="btn btn-white btn-lg">Book Free Demo Now</a>
+        <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20know%20more%20about%20Institek" target="_blank" class="btn btn-wa btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT / LEAD FORM ===================== -->
+  <section class="contact-section" id="contact">
+    <div class="contact-orb"></div>
+    <div class="container contact-inner">
+      <div class="contact-left fade-up">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Book Your <span class="text-gradient">Free Demo</span></h2>
+        <p>See Institek in action with a personalised demo for your institute. Takes just 30 minutes — we'll show you exactly how it fits your workflow.</p>
+
+        <div class="contact-perks">
+          <div class="perk-item">
+            <span class="perk-icon">⚡</span>
+            Response within 2 hours
+          </div>
+          <div class="perk-item">
+            <span class="perk-icon">🎯</span>
+            Personalised to your institute size
+          </div>
+          <div class="perk-item">
+            <span class="perk-icon">🔒</span>
+            No commitment required
+          </div>
+          <div class="perk-item">
+            <span class="perk-icon">📱</span>
+            Demo via Zoom or in-person (Delhi NCR)
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right fade-up">
+        <div class="contact-form-card">
+          <h3>Request a Demo</h3>
+          <form id="lead-form" novalidate>
+            <div class="form-group">
+              <label for="institute-name">Institute Name *</label>
+              <input type="text" id="institute-name" name="institute" placeholder="e.g. Bright Future Academy" required />
+            </div>
+            <div class="form-group">
+              <label for="your-name">Your Name *</label>
+              <input type="text" id="your-name" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+              </div>
+              <div class="form-group">
+                <label for="students">No. of Students</label>
+                <select id="students" name="students">
+                  <option value="">Select range</option>
+                  <option value="<50">Less than 50</option>
+                  <option value="50-150">50 – 150</option>
+                  <option value="150-300">150 – 300</option>
+                  <option value="300+">300+</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@yourinstitute.com" />
+            </div>
+            <div class="form-group">
+              <label for="message">Anything specific you want to see?</label>
+              <textarea id="message" name="message" rows="3" placeholder="e.g. Fee management, test engine..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg form-submit">
+              <span class="btn-text">Request Free Demo</span>
+              <span class="btn-loader" style="display:none">Sending...</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">
+          <span class="logo-mark">I</span>nstitek
+        </a>
+        <p>All-in-one ERP for coaching institutes. Built for India's growing education sector.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://wa.me/919999999999" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#contact">Book Demo</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Refund Policy</a>
+          <a href="#">Security</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:hello@institek.in">hello@institek.in</a>
+          <a href="tel:+919999999999">+91 99999 99999</a>
+          <a href="#">New Delhi, India</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2025 Institek. All rights reserved. Made with ❤️ in India.</p>
+      <p>Empowering 100+ institutes &amp; growing.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== WHATSAPP FLOATING BUTTON ===================== -->
+  <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20know%20more%20about%20Institek%20ERP" target="_blank" class="whatsapp-float" id="wa-float" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-tooltip">Chat with us</span>
+  </a>
+
+  <!-- ===================== SUCCESS MODAL ===================== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-box">
+      <div class="modal-icon">🎉</div>
+      <h3>You're on the list!</h3>
+      <p>We've received your request. Our team will reach out within 2 hours to schedule your personalized demo.</p>
+      <p class="modal-sub">Or connect with us directly on WhatsApp for a faster response.</p>
+      <div class="modal-actions">
+        <a href="https://wa.me/919999999999" target="_blank" class="btn btn-wa">Chat on WhatsApp</a>
+        <button class="btn btn-ghost" id="close-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
